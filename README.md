@@ -1,2 +1,2 @@
 # cse29-lab-10
-Copy of CSE29 Website
+this is for my cse29 lab...
